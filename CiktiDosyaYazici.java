@@ -1,10 +1,10 @@
+// Çıktı dosyası yazıcısı: simülasyon sonuçlarını belgedeki biçimde dosyalara yazar.
+
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.OutputStreamWriter;
 import java.io.Writer;
-
-// Çıktı dosyası yazıcısı: simülasyon sonuçlarını belgedeki biçimde dosyalara yazar.
 
 public class CiktiDosyaYazici {
 

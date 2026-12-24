@@ -1,4 +1,4 @@
-// İzole mahalle bulucu (İster 4, Kural 8) - BFS ile.
+// İzole mahalle bulucu (İster 4, Kural 8) - BFS ile.en yakın komşu
 public class IzoleMahalleBulucu {
 
     public static DinamikDizi<Mahalle> izoleMahalleleriBul(SenaryoVerisi veri) {

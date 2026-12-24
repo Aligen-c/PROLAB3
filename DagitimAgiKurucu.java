@@ -1,4 +1,4 @@
-//Yardım dağıtım ağı kurucu (İster 6, Kural 10) - KRUSKAL minimum yayılan ağaç.
+//Yardım dağıtım ağı kurucu (İster 6, Kural 10) - KRUSKAL minimum yayılan ağacı kullanır
 
 public class DagitimAgiKurucu {
 

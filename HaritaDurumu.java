@@ -1,3 +1,4 @@
+//arayüz
 public class HaritaDurumu {
     public SenaryoVerisi veri;
     public DinamikDizi<Deprem> tumDepremler;

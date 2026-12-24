@@ -1,5 +1,5 @@
 //yalnızca bilgi tutar
-// Komşulukları BAĞLI LİSTE ile tutar 
+// Komşulukları BAĞLI LİSTE ile tutar
 public class Dugum {
     public final String id;
     public final double enlem;

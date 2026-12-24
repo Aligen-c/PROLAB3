@@ -1,4 +1,4 @@
-
+//toplanma alanlarına yapılan atamaların sonuçlarını tutan sınıf
 public class AtamaSonucu {
 
     public final DinamikDizi<MahalleAtamasi> atamalar = new DinamikDizi<MahalleAtamasi>();

@@ -1,4 +1,4 @@
-// Yigit : son giren ilk çıkar. Bağlı liste ile yazıldı.
+// Yigit : son giren ilk çıkar. Bağlı liste ile yazıldı. DFS kritik yol bulucu
 public class Yigit<T> {
     private static class Eleman {
         Object deger;

@@ -1,3 +1,5 @@
-public interface Karsilastirici<T> {                //karşılaştırıcı arayüzü
+  //karşılaştırıcı arayüzü
+
+  public interface Karsilastirici<T> {
     int karsilastir(T a, T b);
 }

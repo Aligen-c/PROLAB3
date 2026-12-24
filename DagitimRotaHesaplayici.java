@@ -1,3 +1,4 @@
+//arayüz
 public class DagitimRotaHesaplayici {
 
     public static DagitimRotaDeposu hesapla(SenaryoVerisi veri, SimulasyonSonucu sim, IlerlemeDinleyicisi dinleyici) {

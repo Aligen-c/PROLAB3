@@ -1,4 +1,4 @@
-// Kritik yol bulucu (İster 5, Kural 9) - DFS tabanlı KÖPRÜ bulma.
+// Kritik yol bulucu (İster 5, Kural 9) - DFS tabanlı son giren ilk çıkar
 
 public class KritikYolBulucu {
 

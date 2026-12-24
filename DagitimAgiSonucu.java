@@ -1,4 +1,4 @@
-//sadece bilgi tutar
+//sadece sonucu tutar
 public class DagitimAgiSonucu {
 
     public final DinamikDizi<DagitimKenari> agacKenarlari = new DinamikDizi<DagitimKenari>();

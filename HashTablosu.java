@@ -1,4 +1,7 @@
 //HashTablosu: HashMap'in kendi yazdığımız hali.
+//asal sayı durumu
+//Hash tablosu, anahtardan hesaplayıp kova numarasına atayarak veriyi kolay bulmayı sağlar,
+//  çakışmaları kovadaki bağlı listeyle çözer ve doluluk oranını aşınca asal boyuta genişleyen bir yapıdır.
 
 public class HashTablosu<V> {
     

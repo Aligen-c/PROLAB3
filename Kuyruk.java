@@ -1,4 +1,4 @@
-//uyruk (FIFO): ilk giren ilk çıkar. önce hepsi ekle, sonra sırayla çıkar. Sıralama için kullanılabilir.
+//kuyruk (FIFO): ilk giren ilk çıkar. önce hepsi ekle, sonra sırayla çıkar. Sıralama için kullanılabilir.
 //yigit ile ters çalışır
 public class Kuyruk<T> {
     private static class Eleman {

@@ -1,10 +1,9 @@
-
 // Amaç: en fazla guclendirme_sayisi yol seçmek; güçlendirilen yol hiçbir depremde kapanmaz,
 // böylece tüm depremlerdeki toplam izole nüfus en çok azalsın.
 
 public class GuclendirmeSecici {
 
-    public static DinamikDizi<Yol> yollariSec(SenaryoVerisi veri, SimulasyonSonucu sim) {
+    public static DinamikDizi<Yol> yollariSec(SenaryoVerisi veri, SimulasyonSonucu sim) { // seçilen yolları döndürür
         int yolSayisi = veri.yolListesi.boyut();
         int depremSayisi = sim.depremSonucListesi.boyut();
 

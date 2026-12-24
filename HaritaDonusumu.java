@@ -1,3 +1,4 @@
+//arayüz
 public class HaritaDonusumu {
     private double boylamCarpani = 1.0;
     private double solDunyaX;

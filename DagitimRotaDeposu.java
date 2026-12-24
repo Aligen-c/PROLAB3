@@ -1,4 +1,4 @@
-
+//arayüz
 public class DagitimRotaDeposu {
     private final DinamikDizi<DinamikDizi<Dugum[]>> depremlerinRotalari = new DinamikDizi<DinamikDizi<Dugum[]>>();
 
